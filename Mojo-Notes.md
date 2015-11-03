@@ -1,3 +1,4 @@
+<pre>
 Mojolicious Notes:
 
 Dependencies:
@@ -239,3 +240,4 @@ sub logout {
     %= submit_button 'Log in', class => 'btn'
 % end
 ## end
+</pre>
