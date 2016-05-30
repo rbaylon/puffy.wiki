@@ -1,8 +1,10 @@
 <pre>
 Mojolicious Notes:
 
-Dependencies:
+Main Package:
 - www/p5-Mojo
+
+Dependencies:
 - devel/p5-Data-Validate-IP
 - security/p5-Crypt-SaltedHash
 
