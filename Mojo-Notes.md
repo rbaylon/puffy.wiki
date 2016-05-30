@@ -2,8 +2,9 @@
 Mojolicious Notes:
 
 Dependencies:
-        Data::Validate::IP
-        p5-Crypt-SaltedHash
+- www/p5-Mojo
+- devel/p5-Data-Validate-IP
+- security/p5-Crypt-SaltedHash
 
 Adding a full mojolicious app
 - mojo generate app MyApp
